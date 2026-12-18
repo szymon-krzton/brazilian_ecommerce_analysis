@@ -12,6 +12,7 @@ env/
 # Data files
 data/raw/
 data/processed/
+sql/practice/
 
 # Jupyter
 *.ipynb_checkpoints
